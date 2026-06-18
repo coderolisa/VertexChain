@@ -1,0 +1,47 @@
+name: Feature request
+description: Use this template to propose new features or enhancements.
+title: "[FEATURE] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide context and a clear proposal for the requested feature.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Problem"
+      description: "What problem are you trying to solve?"
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: "Proposed solution"
+      description: "Describe the proposed change or feature in detail."
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives considered"
+      description: "What alternative solutions did you consider?"
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: "Benefits"
+      description: "What benefits or trade-offs will this change introduce?"
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: "Additional context"
+      description: "Any other context, examples, or mockups that help explain the request."
+
+  - type: input
+    id: related_issues
+    attributes:
+      label: "Related issues or links"
+      placeholder: "#123 or https://..."

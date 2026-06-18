@@ -1,0 +1,72 @@
+name: Bug report
+description: Use this template to report bugs — include steps to reproduce and environment details.
+title: "[BUG] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Before filing**: search existing issues to avoid duplicates.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: "Short description"
+      description: "A concise description of the bug."
+      placeholder: "What happened?"
+      required: true
+
+  - type: textarea
+    id: steps_to_reproduce
+    attributes:
+      label: "Steps to reproduce"
+      description: "Provide a numbered list of steps to reproduce the bug."
+      placeholder: "1. ...\n2. ...\n3. ..."
+      required: true
+
+  - type: textarea
+    id: expected_behavior
+    attributes:
+      label: "Expected behavior"
+      description: "What did you expect to happen?"
+      required: true
+
+  - type: textarea
+    id: actual_behavior
+    attributes:
+      label: "Actual behavior"
+      description: "What actually happened (errors, logs, etc.)."
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: "Environment"
+      description: "OS, browser, Node/Python version, app version, etc."
+      placeholder: "e.g., Ubuntu 22.04, node 18.12.1"
+
+  - type: input
+    id: reproduction_frequency
+    attributes:
+      label: "Reproduction frequency"
+      description: "How often does this occur? (always, sometimes, rare)"
+
+  - type: textarea
+    id: logs_and_screenshots
+    attributes:
+      label: "Logs, stack traces, and/or screenshots"
+      description: "Paste logs or links to screenshots. For large files, attach externally."
+
+  - type: checkboxes
+    id: security
+    attributes:
+      label: "Security-sensitive data"
+      description: "If this report contains a security vulnerability, do NOT include secrets or PII here. Follow the project's SECURITY policy or contact maintainers privately."
+      options:
+        - label: "This report contains security-sensitive information"
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: "Additional context"
+      description: "Any other information that might help us diagnose the issue."
